@@ -1,4 +1,4 @@
-# Data-Literacy-Projec
+# Data-Literacy-Project
 
 This serves as document to navigate the repo.
 
