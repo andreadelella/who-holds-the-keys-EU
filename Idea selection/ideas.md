@@ -1,5 +1,5 @@
 # Main Possible Directions
-1. Is Europe becoming more dependent on foreign arms suppliers?
+1. Is Europe becoming more dependent on foreign arms suppliers or developing independence?
 Data sources: 
 - [SIPRI Arms Transfers Database](https://armstransfers.sipri.org/ArmsTransfer/) --> International arms transfers by supplier, recipient, year, weapon type, and transfer volume (TIV).
 
@@ -82,7 +82,6 @@ Broader European Strategic Investment
 - [EU Cohesion Open Data](https://cohesiondata.ec.europa.eu/) --> EU structural and investment fund allocations by country, region, programme, and policy objective, including innovation, energy, and infrastructure.
 
 - [Kohesio](https://kohesio.eu/) --> EU-funded regional investment projects, including project descriptions, beneficiaries, locations, thematic categories, and funding amounts.
-
 
 
 # Extra Possible Directions
