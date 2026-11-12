@@ -1,5 +1,6 @@
 # Main Possible Directions
-1. Is Europe becoming more dependent on foreign arms suppliers or developing independence?
+## Is Europe becoming more dependent on foreign arms suppliers or developing independence?
+
 Data sources: 
 - [SIPRI Arms Transfers Database](https://armstransfers.sipri.org/ArmsTransfer/) --> International arms transfers by supplier, recipient, year, weapon type, and transfer volume (TIV).
 
@@ -22,7 +23,8 @@ Data sources:
 - [EU Defence Industry Programmes (EDIRPA)](https://commission.europa.eu/strategy-and-policy/eu-budget/performance-and-reporting/programme-performance-statements/eu-defence-industry-reinforcement-through-common-procurement-act-edirpa_en) --> EU-funded joint defence procurement projects, participants, and funding.
 
 
-2. Did sanctions on Russia coincide with increased indirect trade through Kazakhstan?
+## Did sanctions on Russia coincide with increased indirect trade through Kazakhstan?
+
 Data sources:
 
 - [Eurostat Comext — International Trade in Goods](https://ec.europa.eu/eurostat/web/international-trade-in-goods/database) --> Detailed EU exports to Kazakhstan by partner country, year, HS6/CN8 product code, trade value, and quantity. Primary dataset for the EU → Kazakhstan trade leg.
@@ -46,10 +48,10 @@ Kazakhstan's 2025 exports to Russia for seven selected sensitive-product codes h
 Possible extension include other countries with strong ties with Russia to further validate or extend the claim on how EU trade distributed after the war.
 
 
-3. Did Europe's energy-research funding priorities change after 2022?
-Data sources:
+## Did Europe's energy-research funding priorities change after 2022?
 
-Historical EU Research Budgets and Programme Revisions
+Data sources:
+### Historical EU Research Budgets and Programme Revisions
 
 - [European Commission Documents Register](https://ec.europa.eu/transparency/documents-register/) --> Official Commission decisions, implementing acts, amendments, and historical versions of Horizon Europe work programmes.
 
@@ -57,7 +59,7 @@ Historical EU Research Budgets and Programme Revisions
 
 - [EU Publications Office — Cellar](https://op.europa.eu/en/web/cellar/cellar-data/publications) --> Official EU publications, historical programme documents, legal records, and document metadata.
 
-European Research Funding and Project Allocations
+### European Research Funding and Project Allocations
 
 - [CORDIS](https://cordis.europa.eu/projects) --> EU-funded research projects, participating institutions, research topics, project dates, and EU financial contributions.
 
@@ -69,7 +71,7 @@ European Research Funding and Project Allocations
 
 - [EU Innovation Fund Project Portfolio](https://cinea.ec.europa.eu/programmes/innovation-fund/innovation-fund-project-portfolio_en) --> European investments in clean technologies, industrial decarbonization, and energy innovation, including project-level funding information.
 
-National and International Research Priorities
+### National and International Research Priorities
 
 - [Eurostat — Government Budget Allocations for R&D (GBARD)](https://ec.europa.eu/eurostat/databrowser/view/gba_nabsfin07/default/table?lang=en) --> Annual government R&D budget allocations by country and socioeconomic objective, including energy, defence, environment, and industrial technologies.
 
@@ -77,7 +79,7 @@ National and International Research Priorities
 
 - [IEA — Energy Technology RD&D Budgets](https://www.iea.org/data-and-statistics/data-tools/energy-technology-rdd-budgets-data-explorer) --> Government energy research, development, and demonstration budgets by country, year, and technology, including renewables, hydrogen, nuclear energy, fossil fuels, and energy efficiency.
 
-Broader European Strategic Investment
+### Broader European Strategic Investment
 
 - [EU Cohesion Open Data](https://cohesiondata.ec.europa.eu/) --> EU structural and investment fund allocations by country, region, programme, and policy objective, including innovation, energy, and infrastructure.
 
@@ -85,5 +87,6 @@ Broader European Strategic Investment
 
 
 # Extra Possible Directions
-4. Does EU research funding follow Europe's scientific strengths or target its weaknesses (from a geopolitic strategic perspective)? 
+## Does EU research funding follow Europe's scientific strengths or target its weaknesses (from a geopolitic strategic perspective)? 
+
 Data: CORDIS (https://cordis.europa.eu/) · OpenAlex (https://openalex.org/)
