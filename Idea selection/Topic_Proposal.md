@@ -1,6 +1,6 @@
 # Topic Proposal
 
-Title: **Is European rearmament reducing the EU's dependence on non-EU arms suppliers?**
+Title: **To what extent is European rearmament reducing the EU's dependence on non-EU arms suppliers?**
 
 In this project, we aim to investigate whether the European Union is moving towards greater defence industrial autonomy in the context of recent geopolitical developments. We plan to analyse trends in defence expenditure and international arms transfers before and after 2022, comparing countries, equipment categories and supplier origins.
 
