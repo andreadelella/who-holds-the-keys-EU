@@ -1,8 +1,8 @@
 # Topic Proposal
 
-Title: **Is Europe becoming more dependent on foreign arms suppliers or developing independence?**
+Title: **Is European rearmament reducing the EU's dependence on non-EU arms suppliers?**
 
-In this project we want to analyze whether European Union country members are becoming self-sufficient in terms of military industry subsequently to latest geopolitical events. The initial plan is to analyze trends in defence expenditures by categories and by countries and possibly analyze planned equipment procurements. 
+In this project, we aim to investigate whether the European Union is moving towards greater defence industrial autonomy in the context of recent geopolitical developments. We plan to analyse trends in defence expenditure and international arms transfers before and after 2022, comparing countries, equipment categories and supplier origins.
 
 - [SIPRI Arms Transfers Database](https://armstransfers.sipri.org/ArmsTransfer/) --> International arms transfers by supplier, recipient, year, weapon type, and transfer volume (TIV).
 - [NATO Defence Expenditure](https://www.nato.int/en/what-we-do/introduction-to-nato/defence-expenditures-and-natos-5-commitment) --> Defence spending by country, including expenditure on equipment and R&D.
