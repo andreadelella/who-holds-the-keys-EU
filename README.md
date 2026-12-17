@@ -1,7 +1,7 @@
 # To What Extent is European Rearmament Reducing the EU's Dependence on Non-EU Arms Suppliers?
 
 **Data Literacy**
-Manex Martin Erize · Martin Held · Roger Lozano Freixanet · Andrea De Lella
+Andrea De Lella - Manex Martin Erize - Martin Held - Roger Lozano Freixanet
 
 **Repository:** https://github.com/andreadelella/Data-Literacy-Project
 
