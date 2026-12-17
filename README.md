@@ -53,6 +53,8 @@ Possible starts for data sources
 
 ## Team and work split
 
+Initial dimensions division
+
 | Dimension | Owner |
 |---|---|
 | 1. Imports | _Martin_ |
