@@ -58,7 +58,7 @@ Initial dimensions division
 | Dimension | Owner |
 |---|---|
 | 1. Imports | _Martin_ |
-| 2. Money and budget exposure | _Manex_ |
+| 2. Money | _Manex_ |
 | 3. Industrial base and new capacity | _Roger_ |
 | 4. Cooperation and cross-border supply | _Andrea_ |
 
